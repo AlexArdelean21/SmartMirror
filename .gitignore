@@ -17,3 +17,7 @@ logs/
 
 *.png
 *.mp3
+
+# Face recognition data (biometric, generated locally per user)
+pictures/known_faces.pkl
+*.pkl
